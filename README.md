@@ -1,4 +1,5 @@
 
+
 ## 安装
 
 npm安装:
@@ -51,7 +52,7 @@ Vue.use(VueIphonex)
 > 注意加上`v-iphonex`指令
 > 使用`this.$iphonex.$on`监听`init`和`rotate`事件
 > `init`事件会返回`Boolean`类型，`true`表示是iPhoneX
-> `rotate`事件会返回`String`类型，分别为`left`：刘海在左，`right`：刘海在右，`''`空字符串为垂直方向
+> `rotate`事件在屏幕方向改变时触发，返回`String`类型：`left`（刘海在左），`right`（刘海在右），`''`（垂直方向）
 
 ## License
 
